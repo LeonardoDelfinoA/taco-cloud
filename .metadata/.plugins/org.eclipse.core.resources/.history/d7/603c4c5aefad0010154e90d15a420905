@@ -1,0 +1,19 @@
+package tacos.data;
+
+import org.springframework.jdbc.core.JdbcOperations;
+import org.springframework.stereotype.Repository;
+
+import tacos.TacoOrder;
+
+@Repository
+public class JdbcOrderRepository implements OrderRepository {
+
+	private JdbcOperations jdbcOperations;
+	
+	@Override
+	public TacoOrder save(TacoOrder order) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}
