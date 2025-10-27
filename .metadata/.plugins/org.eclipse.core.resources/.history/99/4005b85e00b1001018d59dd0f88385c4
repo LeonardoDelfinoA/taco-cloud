@@ -1,0 +1,9 @@
+package tacos;
+
+public class IngredientUDT {
+	
+	private final String name;
+	
+	private final Ingredient.Type type;
+
+}

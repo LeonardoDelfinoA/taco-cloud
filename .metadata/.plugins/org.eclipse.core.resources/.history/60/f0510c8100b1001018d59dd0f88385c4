@@ -1,0 +1,13 @@
+package tacos;
+
+import lombok.Data;
+
+@Data
+@RequiredArgsConstructor;
+public class IngredientUDT {
+	
+	private final String name;
+	
+	private final Ingredient.Type type;
+
+}

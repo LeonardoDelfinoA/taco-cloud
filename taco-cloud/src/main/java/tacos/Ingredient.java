@@ -1,8 +1,8 @@
 package tacos;
 
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
+import org.springframework.data.cassandra.core.mapping.PrimaryKey;
+import org.springframework.data.cassandra.core.mapping.Table;
 
 import lombok.AccessLevel;
 import lombok.AllArgsConstructor;
@@ -11,13 +11,13 @@ import lombok.NoArgsConstructor;
 
 
 @Data
-@Entity
 @AllArgsConstructor
 @NoArgsConstructor(access=AccessLevel.PRIVATE, force=true)
+@Table
 public class Ingredient {
 	
 	
-	@Id
+	@PrimaryKey
 	private final String id;
 	private final String name;
 	private final Type type;
